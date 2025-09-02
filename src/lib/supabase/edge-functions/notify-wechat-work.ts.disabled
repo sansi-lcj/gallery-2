@@ -1,0 +1,200 @@
+// WeChat Work notification Edge Function
+// This function handles sending notifications to WeChat Work webhooks
+
+import { serve } from "https://deno.land/std@0.168.0/http/server.ts"
+
+interface LeadData {
+  id: string;
+  type: 'directed' | 'global';
+  sourcePage: 'work' | 'author' | 'global_fab';
+  workId?: string;
+  authorId?: string;
+  formData: {
+    name: string;
+    email: string;
+    company?: string;
+    country?: string;
+    state?: string;
+    category?: string;
+    budgetRange?: string;
+    message: string;
+  };
+  status?: string;
+  assignedTo?: string;
+  createdAt?: string;
+  updatedAt?: string;
+}
+
+interface NotificationPayload {
+  leadId: string;
+  action: 'new_lead' | 'status_change';
+  webhookUrl: string;
+  leadData: LeadData;
+  oldStatus?: string;
+  newStatus?: string;
+}
+
+function formatLeadMessage(payload: NotificationPayload): string {
+  const { leadData, action, oldStatus, newStatus } = payload;
+  const { formData } = leadData;
+
+  let title = '';
+  let statusInfo = '';
+
+  if (action === 'new_lead') {
+    title = '🎯 新的潜在客户提交';
+  } else if (action === 'status_change') {
+    title = '📋 客户状态更新';
+    statusInfo = `\n**状态变更**: ${oldStatus} → ${newStatus}`;
+  }
+
+  const leadType = leadData.type === 'directed' ? '定向询盘' : '通用询盘';
+  const sourcePage = {
+    'work': '作品详情页',
+    'author': '作者页面',
+    'global_fab': '全局联系按钮'
+  }[leadData.sourcePage] || leadData.sourcePage;
+
+  return `${title}
+
+**客户信息**:
+- 姓名: ${formData.name}
+- 邮箱: ${formData.email}
+- 公司: ${formData.company || '未提供'}
+- 地区: ${formData.country ? `${formData.country}${formData.state ? `, ${formData.state}` : ''}` : '未提供'}
+- 项目类别: ${formData.category || '未指定'}
+- 预算范围: ${formData.budgetRange || '未提供'}
+
+**询盘详情**:
+- 类型: ${leadType}
+- 来源页面: ${sourcePage}
+- 作品ID: ${leadData.workId || '无'}
+- 作者ID: ${leadData.authorId || '无'}${statusInfo}
+
+**客户留言**:
+${formData.message}
+
+**操作链接**: [查看详情](${Deno.env.get('ADMIN_DASHBOARD_URL')}/leads/${leadData.id})
+
+---
+*提交时间: ${leadData.createdAt ? new Date(leadData.createdAt).toLocaleString('zh-CN') : '未知'}*`;
+}
+
+async function sendWeChatWorkNotification(webhookUrl: string, message: string): Promise<boolean> {
+  try {
+    const response = await fetch(webhookUrl, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify({
+        msgtype: 'markdown',
+        markdown: {
+          content: message
+        }
+      })
+    });
+
+    if (!response.ok) {
+      console.error(`WeChat Work notification failed: ${response.status} ${response.statusText}`);
+      return false;
+    }
+
+    const result = await response.json();
+    if (result.errcode !== 0) {
+      console.error(`WeChat Work API error: ${result.errcode} - ${result.errmsg}`);
+      return false;
+    }
+
+    console.log('WeChat Work notification sent successfully');
+    return true;
+  } catch (error) {
+    console.error('Error sending WeChat Work notification:', error);
+    return false;
+  }
+}
+
+serve(async (req) => {
+  // Handle CORS preflight requests
+  if (req.method === 'OPTIONS') {
+    return new Response(null, {
+      status: 200,
+      headers: {
+        'Access-Control-Allow-Origin': '*',
+        'Access-Control-Allow-Methods': 'POST, OPTIONS',
+        'Access-Control-Allow-Headers': 'Content-Type, Authorization',
+      },
+    });
+  }
+
+  if (req.method !== 'POST') {
+    return new Response(
+      JSON.stringify({ error: 'Method not allowed' }),
+      { 
+        status: 405,
+        headers: { 'Content-Type': 'application/json' }
+      }
+    );
+  }
+
+  try {
+    const payload: NotificationPayload = await req.json();
+    
+    // Validate required fields
+    if (!payload.leadId || !payload.action || !payload.webhookUrl || !payload.leadData) {
+      return new Response(
+        JSON.stringify({ error: 'Missing required fields' }),
+        { 
+          status: 400,
+          headers: { 'Content-Type': 'application/json' }
+        }
+      );
+    }
+
+    // Format the message
+    const message = formatLeadMessage(payload);
+
+    // Send notification to WeChat Work
+    const success = await sendWeChatWorkNotification(payload.webhookUrl, message);
+
+    if (success) {
+      return new Response(
+        JSON.stringify({ 
+          success: true, 
+          message: 'Notification sent successfully',
+          leadId: payload.leadId
+        }),
+        { 
+          status: 200,
+          headers: { 'Content-Type': 'application/json' }
+        }
+      );
+    } else {
+      return new Response(
+        JSON.stringify({ 
+          success: false, 
+          error: 'Failed to send notification',
+          leadId: payload.leadId
+        }),
+        { 
+          status: 500,
+          headers: { 'Content-Type': 'application/json' }
+        }
+      );
+    }
+
+  } catch (error) {
+    console.error('Edge function error:', error);
+    return new Response(
+      JSON.stringify({ 
+        success: false, 
+        error: 'Internal server error',
+        details: error.message
+      }),
+      { 
+        status: 500,
+        headers: { 'Content-Type': 'application/json' }
+      }
+    );
+  }
+});

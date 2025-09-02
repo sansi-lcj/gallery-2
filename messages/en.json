@@ -1,0 +1,177 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "retry": "Retry",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "view": "View",
+    "share": "Share",
+    "like": "Like",
+    "favorite": "Favorite",
+    "contact": "Contact",
+    "search": "Search",
+    "filter": "Filter",
+    "clear": "Clear",
+    "clearAll": "Clear all",
+    "showMore": "Show more",
+    "showLess": "Show less",
+    "noResults": "No results found",
+    "tryAgain": "Try again"
+  },
+  "navigation": {
+    "home": "Home",
+    "categories": "Categories",
+    "works": "Works",
+    "authors": "Authors",
+    "about": "About",
+    "contact": "Contact",
+    "language": "Language"
+  },
+  "homepage": {
+    "title": "Discover Amazing VR & 3D Content",
+    "subtitle": "Connect with creators worldwide for your next spatial project",
+    "searchPlaceholder": "Search works, categories, or locations...",
+    "featuredWorks": "Featured Works",
+    "categories": "Browse by Category",
+    "viewAll": "View All",
+    "contactUs": "Contact Us"
+  },
+  "categories": {
+    "title": "Categories",
+    "subtitle": "Explore VR works by industry and type",
+    "architecture": "Architecture",
+    "realEstate": "Real Estate",
+    "retail": "Retail",
+    "hospitality": "Hospitality",
+    "office": "Office",
+    "residential": "Residential",
+    "industrial": "Industrial",
+    "other": "Other"
+  },
+  "works": {
+    "title": "VR Works",
+    "views": "views",
+    "likes": "likes",
+    "favorites": "favorites",
+    "floors": "floors",
+    "floor": "floor",
+    "uploadedOn": "Uploaded on",
+    "capturedOn": "Captured on",
+    "location": "Location",
+    "area": "Area",
+    "device": "Device",
+    "tags": "Tags",
+    "author": "Author",
+    "contactAuthor": "Contact Author",
+    "viewWork": "View Work",
+    "relatedWorks": "Related Works",
+    "noMoreResults": "No more results to show"
+  },
+  "filters": {
+    "title": "Filters",
+    "categories": "Categories",
+    "countries": "Countries",
+    "tags": "Tags",
+    "areaRange": "Area Range",
+    "sortBy": "Sort By",
+    "popularity": "Popularity",
+    "editorsPickSort": "Editor's Pick",
+    "newestSort": "Newest",
+    "popularSort": "Popular",
+    "relevanceSort": "Relevance",
+    "anySize": "Any Size",
+    "small": "Small",
+    "medium": "Medium",
+    "large": "Large",
+    "extraLarge": "Extra Large",
+    "activeFilters": "Active filters"
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "subtitle": "Tell us about your VR/3D project needs",
+    "name": "Name",
+    "email": "Email",
+    "company": "Company",
+    "country": "Country",
+    "state": "State/Province",
+    "category": "Project Category",
+    "budgetRange": "Budget Range",
+    "message": "Message",
+    "send": "Send Message",
+    "sending": "Sending...",
+    "success": "Message Sent!",
+    "successMessage": "Thank you for your inquiry. We'll get back to you within 24 hours.",
+    "error": "Failed to send message. Please try again.",
+    "required": "Required",
+    "privacyNotice": "By submitting this form, you agree to our privacy policy and terms of service.",
+    "contactAbout": "Contact about '{title}'",
+    "contactAuthor": "Contact {author}",
+    "interestedInWork": "Interested in this VR work? Send a message to get more information or discuss your project needs."
+  },
+  "units": {
+    "squareMeters": "m²",
+    "squareFeet": "ft²",
+    "meters": "m",
+    "feet": "ft"
+  },
+  "accessibility": {
+    "skipToContent": "Skip to main content",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "openFilters": "Open filters",
+    "closeFilters": "Close filters",
+    "previousImage": "Previous image",
+    "nextImage": "Next image",
+    "playVideo": "Play video",
+    "pauseVideo": "Pause video",
+    "muteVideo": "Mute video",
+    "unmuteVideo": "Unmute video",
+    "fullscreen": "Enter fullscreen",
+    "exitFullscreen": "Exit fullscreen",
+    "loading": "Content is loading",
+    "imageAlt": "Image of {title}",
+    "authorAvatar": "Avatar of {author}",
+    "workThumbnail": "Thumbnail of {title}",
+    "categoryIcon": "Category icon for {category}"
+  },
+  "errors": {
+    "pageError": {
+      "title": "Something went wrong",
+      "description": "We encountered an unexpected error. Please try refreshing the page."
+    },
+    "componentError": {
+      "title": "Component Error",
+      "description": "This section couldn't load properly. You can try refreshing or continue browsing."
+    },
+    "actions": {
+      "retry": "Try Again",
+      "goHome": "Go Home"
+    },
+    "media": {
+      "image": "Failed to load image",
+      "video": "Failed to load video",
+      "3d": "Failed to load 3D content",
+      "floorplan": "Failed to load floor plan",
+      "retry": "Retry",
+      "retrying": "Retrying..."
+    },
+    "api": {
+      "title": "Connection Error",
+      "network": "Network connection failed. Please check your internet connection.",
+      "timeout": "Request timed out. Please try again.",
+      "notFound": "The requested content was not found.",
+      "server": "Server error occurred. Please try again later.",
+      "unauthorized": "You are not authorized to access this content.",
+      "forbidden": "Access to this content is forbidden.",
+      "unknown": "An unexpected error occurred. Please try again.",
+      "retry": "Retry",
+      "retrying": "Retrying..."
+    },
+    "network": {
+      "offline": "You are currently offline. Some features may not work properly."
+    }
+  }
+}

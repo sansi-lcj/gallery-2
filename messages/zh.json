@@ -1,0 +1,177 @@
+{
+  "common": {
+    "loading": "加载中...",
+    "error": "错误",
+    "retry": "重试",
+    "cancel": "取消",
+    "save": "保存",
+    "delete": "删除",
+    "edit": "编辑",
+    "view": "查看",
+    "share": "分享",
+    "like": "点赞",
+    "favorite": "收藏",
+    "contact": "联系",
+    "search": "搜索",
+    "filter": "筛选",
+    "clear": "清除",
+    "clearAll": "清除全部",
+    "showMore": "显示更多",
+    "showLess": "显示更少",
+    "noResults": "未找到结果",
+    "tryAgain": "重试"
+  },
+  "navigation": {
+    "home": "首页",
+    "categories": "分类",
+    "works": "作品",
+    "authors": "作者",
+    "about": "关于",
+    "contact": "联系",
+    "language": "语言"
+  },
+  "homepage": {
+    "title": "发现精彩的VR和3D内容",
+    "subtitle": "与全球创作者联系，开启您的下一个空间项目",
+    "searchPlaceholder": "搜索作品、分类或位置...",
+    "featuredWorks": "精选作品",
+    "categories": "按分类浏览",
+    "viewAll": "查看全部",
+    "contactUs": "联系我们"
+  },
+  "categories": {
+    "title": "分类",
+    "subtitle": "按行业和类型探索VR作品",
+    "architecture": "建筑",
+    "realEstate": "房地产",
+    "retail": "零售",
+    "hospitality": "酒店业",
+    "office": "办公",
+    "residential": "住宅",
+    "industrial": "工业",
+    "other": "其他"
+  },
+  "works": {
+    "title": "VR作品",
+    "views": "浏览",
+    "likes": "点赞",
+    "favorites": "收藏",
+    "floors": "层",
+    "floor": "层",
+    "uploadedOn": "上传于",
+    "capturedOn": "拍摄于",
+    "location": "位置",
+    "area": "面积",
+    "device": "设备",
+    "tags": "标签",
+    "author": "作者",
+    "contactAuthor": "联系作者",
+    "viewWork": "查看作品",
+    "relatedWorks": "相关作品",
+    "noMoreResults": "没有更多结果"
+  },
+  "filters": {
+    "title": "筛选",
+    "categories": "分类",
+    "countries": "国家",
+    "tags": "标签",
+    "areaRange": "面积范围",
+    "sortBy": "排序",
+    "popularity": "热度",
+    "editorsPickSort": "编辑推荐",
+    "newestSort": "最新",
+    "popularSort": "热门",
+    "relevanceSort": "相关性",
+    "anySize": "任意大小",
+    "small": "小型",
+    "medium": "中型",
+    "large": "大型",
+    "extraLarge": "超大型",
+    "activeFilters": "当前筛选"
+  },
+  "contact": {
+    "title": "联系我们",
+    "subtitle": "告诉我们您的VR/3D项目需求",
+    "name": "姓名",
+    "email": "邮箱",
+    "company": "公司",
+    "country": "国家",
+    "state": "省/州",
+    "category": "项目类别",
+    "budgetRange": "预算范围",
+    "message": "留言",
+    "send": "发送消息",
+    "sending": "发送中...",
+    "success": "消息已发送！",
+    "successMessage": "感谢您的咨询。我们将在24小时内回复您。",
+    "error": "发送失败，请重试。",
+    "required": "必填",
+    "privacyNotice": "提交此表单即表示您同意我们的隐私政策和服务条款。",
+    "contactAbout": "关于「{title}」的咨询",
+    "contactAuthor": "联系{author}",
+    "interestedInWork": "对这个VR作品感兴趣？发送消息获取更多信息或讨论您的项目需求。"
+  },
+  "units": {
+    "squareMeters": "平方米",
+    "squareFeet": "平方英尺",
+    "meters": "米",
+    "feet": "英尺"
+  },
+  "accessibility": {
+    "skipToContent": "跳转到主要内容",
+    "openMenu": "打开菜单",
+    "closeMenu": "关闭菜单",
+    "openFilters": "打开筛选",
+    "closeFilters": "关闭筛选",
+    "previousImage": "上一张图片",
+    "nextImage": "下一张图片",
+    "playVideo": "播放视频",
+    "pauseVideo": "暂停视频",
+    "muteVideo": "静音",
+    "unmuteVideo": "取消静音",
+    "fullscreen": "全屏",
+    "exitFullscreen": "退出全屏",
+    "loading": "内容加载中",
+    "imageAlt": "{title}的图片",
+    "authorAvatar": "{author}的头像",
+    "workThumbnail": "{title}的缩略图",
+    "categoryIcon": "{category}的分类图标"
+  },
+  "errors": {
+    "pageError": {
+      "title": "出现了问题",
+      "description": "遇到了意外错误，请尝试刷新页面。"
+    },
+    "componentError": {
+      "title": "组件错误",
+      "description": "此部分无法正常加载，您可以尝试刷新或继续浏览。"
+    },
+    "actions": {
+      "retry": "重试",
+      "goHome": "返回首页"
+    },
+    "media": {
+      "image": "图片加载失败",
+      "video": "视频加载失败",
+      "3d": "3D内容加载失败",
+      "floorplan": "平面图加载失败",
+      "retry": "重试",
+      "retrying": "重试中..."
+    },
+    "api": {
+      "title": "连接错误",
+      "network": "网络连接失败，请检查您的网络连接。",
+      "timeout": "请求超时，请重试。",
+      "notFound": "未找到请求的内容。",
+      "server": "服务器错误，请稍后重试。",
+      "unauthorized": "您无权访问此内容。",
+      "forbidden": "禁止访问此内容。",
+      "unknown": "发生了意外错误，请重试。",
+      "retry": "重试",
+      "retrying": "重试中..."
+    },
+    "network": {
+      "offline": "您当前处于离线状态，某些功能可能无法正常工作。"
+    }
+  }
+}

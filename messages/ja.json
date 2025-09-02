@@ -1,0 +1,177 @@
+{
+  "common": {
+    "loading": "読み込み中...",
+    "error": "エラー",
+    "retry": "再試行",
+    "cancel": "キャンセル",
+    "save": "保存",
+    "delete": "削除",
+    "edit": "編集",
+    "view": "表示",
+    "share": "共有",
+    "like": "いいね",
+    "favorite": "お気に入り",
+    "contact": "連絡",
+    "search": "検索",
+    "filter": "フィルター",
+    "clear": "クリア",
+    "clearAll": "すべてクリア",
+    "showMore": "もっと見る",
+    "showLess": "少なく表示",
+    "noResults": "結果が見つかりません",
+    "tryAgain": "再試行"
+  },
+  "navigation": {
+    "home": "ホーム",
+    "categories": "カテゴリー",
+    "works": "作品",
+    "authors": "作者",
+    "about": "について",
+    "contact": "連絡",
+    "language": "言語"
+  },
+  "homepage": {
+    "title": "素晴らしいVRと3Dコンテンツを発見",
+    "subtitle": "次の空間プロジェクトのために世界中のクリエイターとつながる",
+    "searchPlaceholder": "作品、カテゴリー、場所を検索...",
+    "featuredWorks": "注目の作品",
+    "categories": "カテゴリー別に閲覧",
+    "viewAll": "すべて表示",
+    "contactUs": "お問い合わせ"
+  },
+  "categories": {
+    "title": "カテゴリー",
+    "subtitle": "業界とタイプ別にVR作品を探索",
+    "architecture": "建築",
+    "realEstate": "不動産",
+    "retail": "小売",
+    "hospitality": "ホスピタリティ",
+    "office": "オフィス",
+    "residential": "住宅",
+    "industrial": "産業",
+    "other": "その他"
+  },
+  "works": {
+    "title": "VR作品",
+    "views": "ビュー",
+    "likes": "いいね",
+    "favorites": "お気に入り",
+    "floors": "階",
+    "floor": "階",
+    "uploadedOn": "アップロード日",
+    "capturedOn": "撮影日",
+    "location": "場所",
+    "area": "面積",
+    "device": "デバイス",
+    "tags": "タグ",
+    "author": "作者",
+    "contactAuthor": "作者に連絡",
+    "viewWork": "作品を見る",
+    "relatedWorks": "関連作品",
+    "noMoreResults": "これ以上の結果はありません"
+  },
+  "filters": {
+    "title": "フィルター",
+    "categories": "カテゴリー",
+    "countries": "国",
+    "tags": "タグ",
+    "areaRange": "面積範囲",
+    "sortBy": "並び替え",
+    "popularity": "人気度",
+    "editorsPickSort": "編集者のおすすめ",
+    "newestSort": "最新",
+    "popularSort": "人気",
+    "relevanceSort": "関連性",
+    "anySize": "任意のサイズ",
+    "small": "小",
+    "medium": "中",
+    "large": "大",
+    "extraLarge": "特大",
+    "activeFilters": "アクティブなフィルター"
+  },
+  "contact": {
+    "title": "お問い合わせ",
+    "subtitle": "VR/3Dプロジェクトのニーズをお聞かせください",
+    "name": "名前",
+    "email": "メール",
+    "company": "会社",
+    "country": "国",
+    "state": "都道府県",
+    "category": "プロジェクトカテゴリー",
+    "budgetRange": "予算範囲",
+    "message": "メッセージ",
+    "send": "メッセージを送信",
+    "sending": "送信中...",
+    "success": "メッセージが送信されました！",
+    "successMessage": "お問い合わせありがとうございます。24時間以内にご返信いたします。",
+    "error": "送信に失敗しました。もう一度お試しください。",
+    "required": "必須",
+    "privacyNotice": "このフォームを送信することで、プライバシーポリシーと利用規約に同意したものとみなされます。",
+    "contactAbout": "「{title}」についてのお問い合わせ",
+    "contactAuthor": "{author}に連絡",
+    "interestedInWork": "このVR作品に興味がありますか？詳細情報やプロジェクトのニーズについて話し合うためにメッセージを送信してください。"
+  },
+  "units": {
+    "squareMeters": "平方メートル",
+    "squareFeet": "平方フィート",
+    "meters": "メートル",
+    "feet": "フィート"
+  },
+  "accessibility": {
+    "skipToContent": "メインコンテンツにスキップ",
+    "openMenu": "メニューを開く",
+    "closeMenu": "メニューを閉じる",
+    "openFilters": "フィルターを開く",
+    "closeFilters": "フィルターを閉じる",
+    "previousImage": "前の画像",
+    "nextImage": "次の画像",
+    "playVideo": "動画を再生",
+    "pauseVideo": "動画を一時停止",
+    "muteVideo": "動画をミュート",
+    "unmuteVideo": "動画のミュートを解除",
+    "fullscreen": "フルスクリーン",
+    "exitFullscreen": "フルスクリーンを終了",
+    "loading": "コンテンツを読み込み中",
+    "imageAlt": "{title}の画像",
+    "authorAvatar": "{author}のアバター",
+    "workThumbnail": "{title}のサムネイル",
+    "categoryIcon": "{category}のカテゴリーアイコン"
+  },
+  "errors": {
+    "pageError": {
+      "title": "問題が発生しました",
+      "description": "予期しないエラーが発生しました。ページを更新してみてください。"
+    },
+    "componentError": {
+      "title": "コンポーネントエラー",
+      "description": "このセクションが正常に読み込めませんでした。更新するか、閲覧を続けることができます。"
+    },
+    "actions": {
+      "retry": "再試行",
+      "goHome": "ホームに戻る"
+    },
+    "media": {
+      "image": "画像の読み込みに失敗しました",
+      "video": "動画の読み込みに失敗しました",
+      "3d": "3Dコンテンツの読み込みに失敗しました",
+      "floorplan": "フロアプランの読み込みに失敗しました",
+      "retry": "再試行",
+      "retrying": "再試行中..."
+    },
+    "api": {
+      "title": "接続エラー",
+      "network": "ネットワーク接続に失敗しました。インターネット接続を確認してください。",
+      "timeout": "リクエストがタイムアウトしました。もう一度お試しください。",
+      "notFound": "要求されたコンテンツが見つかりませんでした。",
+      "server": "サーバーエラーが発生しました。後でもう一度お試しください。",
+      "unauthorized": "このコンテンツにアクセスする権限がありません。",
+      "forbidden": "このコンテンツへのアクセスは禁止されています。",
+      "unknown": "予期しないエラーが発生しました。もう一度お試しください。",
+      "retry": "再試行",
+      "retrying": "再試行中..."
+    },
+    "network": {
+      "offline": "現在オフラインです。一部の機能が正常に動作しない可能性があります。"
+    }
+  }
+}

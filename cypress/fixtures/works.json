@@ -1,0 +1,99 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": "work-1",
+      "title": "Modern Apartment Downtown",
+      "summary": "A beautiful modern apartment in the heart of downtown",
+      "categories": ["real-estate"],
+      "tags": ["modern", "apartment", "downtown"],
+      "location": {
+        "country": "United States",
+        "state": "California"
+      },
+      "metrics": {
+        "views": 1500,
+        "likes": 45,
+        "favorites": 12,
+        "hotScore": 85
+      },
+      "area": {
+        "value": 120,
+        "unit": "m2"
+      },
+      "floors": 2,
+      "shootAt": "2024-01-15",
+      "uploadedAt": "2024-01-16",
+      "authorId": "author-1",
+      "media": {
+        "cover": "https://example.com/cover1.jpg",
+        "tour3D": "https://example.com/tour1.html",
+        "images": ["image1.jpg", "image2.jpg"],
+        "videos": [],
+        "floorplan": ["floor1.jpg"],
+        "pointCloudPreview": []
+      },
+      "structured": {
+        "hasFloorplan": true,
+        "hasVideo": false,
+        "hasPointCloud": false,
+        "deviceModel": "Camera Pro"
+      },
+      "seo": {
+        "slug": "modern-apartment-downtown",
+        "languages": ["en"]
+      },
+      "status": "published"
+    },
+    {
+      "id": "work-2",
+      "title": "Luxury Villa with Pool",
+      "summary": "Stunning luxury villa with infinity pool and ocean views",
+      "categories": ["real-estate"],
+      "tags": ["luxury", "villa", "pool", "ocean-view"],
+      "location": {
+        "country": "United States",
+        "state": "Florida"
+      },
+      "metrics": {
+        "views": 2300,
+        "likes": 78,
+        "favorites": 23,
+        "hotScore": 92
+      },
+      "area": {
+        "value": 350,
+        "unit": "m2"
+      },
+      "floors": 3,
+      "shootAt": "2024-01-10",
+      "uploadedAt": "2024-01-12",
+      "authorId": "author-2",
+      "media": {
+        "cover": "https://example.com/cover2.jpg",
+        "tour3D": "https://example.com/tour2.html",
+        "images": ["image3.jpg", "image4.jpg", "image5.jpg"],
+        "videos": ["video1.mp4"],
+        "floorplan": ["floor2.jpg", "floor3.jpg"],
+        "pointCloudPreview": ["cloud1.jpg"]
+      },
+      "structured": {
+        "hasFloorplan": true,
+        "hasVideo": true,
+        "hasPointCloud": true,
+        "deviceModel": "Camera Pro Max"
+      },
+      "seo": {
+        "slug": "luxury-villa-with-pool",
+        "languages": ["en"]
+      },
+      "status": "published"
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 20,
+    "total": 2,
+    "hasMore": false
+  }
+}
